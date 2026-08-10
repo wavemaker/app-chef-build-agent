@@ -32,6 +32,7 @@ class ReactnativeCook {
         let result = {};
         const _package = require(`${buildFolder}/src/package.json`)
         this.setEnvironment(_package.dependencies.expo);
+        global.verbose = true;
         try {
             if (settings.platform === 'ios') {
                 result = await command.build({
