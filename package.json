@@ -1,6 +1,6 @@
 {
   "name": "app-chef-build-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Here a cook is created for  App Chef. A cook looks upto App Chef  for a app build task. Worker completes the assigned task and hands over the output to the chef.",
   "main": "cook.js",
   "scripts": {
@@ -17,19 +17,23 @@
   "author": "Srinivasa Rao Boyina",
   "license": "ISC",
   "dependencies": {
-    "@wavemaker/wm-cordova-cli": "~3.2.0",
-    "@wavemaker/wm-reactnative-cli": "~1.8.4",
-    "async": "^3.2.0",
-    "aws-sdk": "^2.737.0",
-    "axios": "0.21.0",
-    "execa": "^4.0.3",
-    "form-data": "^3.0.0",
-    "fs-extra": "^9.0.1",
+    "@wavemaker/wm-cordova-cli": "~4.0.2",
+    "@wavemaker/wm-reactnative-cli": "~1.9.8",
+    "async": "^3.2.6",
+    "aws-sdk": "^2.1693.0",
+    "axios": "1.19.0",
+    "execa": "^10.0.1",
+    "form-data": "^4.0.6",
+    "fs-extra": "^11.4.0",
     "request": "^2.88.2",
     "requests": "^0.3.0",
-    "semver": "^7.3.5",
-    "unzipper": "^0.10.11",
-    "winston": "^3.3.3",
-    "yargs": "^15.4.1"
+    "semver": "^7.8.5",
+    "unzipper": "^0.12.5",
+    "winston": "^3.19.0",
+    "yargs": "^18.1.0"
+  },
+  "overrides": {
+    "axios": "1.19.0",
+    "form-data": "^4.0.6"
   }
 }
